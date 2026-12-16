@@ -1,0 +1,6 @@
+{
+  "name": "ATS Autopsy & Impact Sniper",
+  "description": "Production-grade career intelligence workspace with real-time heuristic XYZ bullet auditing, dual-mode screener audits, and proof-of-work pitch synthesis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
